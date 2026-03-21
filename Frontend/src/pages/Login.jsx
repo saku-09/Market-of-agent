@@ -1,5 +1,5 @@
 import { Mail, Lock, Wallet } from "lucide-react";
-
+import { Link } from "react-router-dom";
 export default function Login() {
   return (
     <div className="min-h-screen bg-[#020617] flex flex-col items-center justify-center px-4 text-white">
@@ -87,10 +87,12 @@ export default function Login() {
       {/* SIGNUP TEXT (OUTSIDE CARD) */}
 
       <p className="text-gray-400 text-sm mt-6">
-        Don't have an account?
-        <span className="text-indigo-500 ml-1 cursor-pointer hover:underline">
+      Don't have an account?
+          <Link
+          to="/get-started"
+          className="text-indigo-500 ml-1 hover:underline">
           Sign up
-        </span>
+        </Link>
       </p>
 
     </div>

@@ -1,6 +1,8 @@
 import { ArrowRight, Star, Search, Lock, Zap, Shield, Globe, Cpu } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 export default function Home() {
+  const navigate = useNavigate();
   return (
     <div className="bg-[#020617] text-white">
 
@@ -71,9 +73,12 @@ export default function Home() {
             </p>
           </div>
 
-          <button className="flex items-center gap-2 text-gray-400 hover:text-white">
-            View all <ArrowRight size={18} />
-          </button>
+            <button
+        onClick={() => navigate("/marketplace")}
+        className="flex items-center gap-2 text-gray-400 hover:text-white"
+      >
+        View all <ArrowRight size={18} />
+      </button>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
